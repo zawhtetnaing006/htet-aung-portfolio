@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Htet Aung Shine · Portfolio</title>
+    <style>
+      :root {
+        --bg: #05060a;
+        --card: rgba(15, 23, 42, 0.85);
+        --blue: #3f86ff;
+        --accent: #0ea5e9;
+        --text: #e2e8f0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+        background: linear-gradient(135deg, var(--bg) 0%, #020312 60%, #030918 100%);
+        color: var(--text);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+      .panel {
+        max-width: 720px;
+        width: 100%;
+        border-radius: 24px;
+        padding: 3rem;
+        background: var(--card);
+        box-shadow: 0 40px 80px rgba(2, 6, 23, 0.55);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: clamp(2.3rem, 3vw, 3rem);
+      }
+      h2 {
+        color: var(--blue);
+        margin-bottom: 1rem;
+      }
+      p {
+        margin: 0 0 1rem;
+        line-height: 1.6;
+      }
+      .list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 0.75rem;
+      }
+      .chip {
+        padding: 0.75rem 1rem;
+        border-radius: 999px;
+        background: rgba(63, 134, 255, 0.16);
+        border: 1px solid rgba(63, 134, 255, 0.3);
+        font-size: 0.95rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+      .footer {
+        margin-top: 2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 1rem;
+        display: flex;
+        gap: 2rem;
+        flex-wrap: wrap;
+        font-size: 0.95rem;
+      }
+      .tag {
+        color: var(--accent);
+      }
+      @media (max-width: 540px) {
+        body {
+          padding: 1rem;
+        }
+        .panel {
+          padding: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="panel">
+      <h1>Htet Aung Shine</h1>
+      <h2>Full Stack Developer &amp; Software Engineer</h2>
+      <p>
+        Htet Aung Shine builds focused, modern experiences with JavaScript, React, and Node.js.
+        He balances polished interfaces with backend craft, bringing thoughtful apps to life from Bangkok.
+      </p>
+      <div class="list">
+        <div class="chip">React</div>
+        <div class="chip">Node.js</div>
+        <div class="chip">Web Development</div>
+        <div class="chip">Software Engineering</div>
+        <div class="chip">Modern Tooling</div>
+        <div class="chip">Bangkok</div>
+      </div>
+      <div class="footer">
+        <div>
+          <span class="tag">Email</span>
+          <div>htetaungshine.dev@protonmail.com</div>
+        </div>
+        <div>
+          <span class="tag">Connect</span>
+          <div>GitHub · GitLab · LinkedIn</div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
